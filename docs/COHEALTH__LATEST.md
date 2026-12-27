@@ -2,7 +2,7 @@
 
 > Shadow-mode CoGuardian v0 (report-only).
 
-- GENERATED_UTC=20261226T095227Z
+- GENERATED_UTC=20261227T101214Z
 - INPUT_COBUSMIRROR_SHA=04bed0636172b425fbb3ca85ced3af69b35aff14
 - INPUT_RAW_BASE=https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14
 - RAW_COPRE=https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/canon/COPRE_SUBSESSION__LATEST.md
@@ -10,22 +10,22 @@
 
 ## Summary
 - OK=0
-- NEEDS_FIELDS=24
-- MISSING_OR_UNFETCHABLE=76
+- NEEDS_FIELDS=19
+- MISSING_OR_UNFETCHABLE=81
 
 ## Subsessions
 
 | Sub | Status | LastUTC | LastState | RAW |
 |---|---|---|---|---|
-| Sub1 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub1__LATEST.md |
+| Sub1 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub1__LATEST.md |
 | Sub2 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub2__LATEST.md |
 | Sub3 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub3__LATEST.md |
 | Sub4 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub4__LATEST.md |
 | Sub5 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub5__LATEST.md |
 | Sub6 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub6__LATEST.md |
 | Sub7 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub7__LATEST.md |
-| Sub8 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub8__LATEST.md |
-| Sub9 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub9__LATEST.md |
+| Sub8 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub8__LATEST.md |
+| Sub9 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub9__LATEST.md |
 | Sub10 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub10__LATEST.md |
 | Sub11 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub11__LATEST.md |
 | Sub12 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub12__LATEST.md |
@@ -39,8 +39,8 @@
 | Sub20 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub20__LATEST.md |
 | Sub21 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub21__LATEST.md |
 | Sub22 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub22__LATEST.md |
-| Sub23 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub23__LATEST.md |
-| Sub24 | NEEDS_UTC |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub24__LATEST.md |
+| Sub23 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub23__LATEST.md |
+| Sub24 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub24__LATEST.md |
 | Sub25 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub25__LATEST.md |
 | Sub26 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub26__LATEST.md |
 | Sub27 | MISSING/UNFETCHABLE |  |  | https://raw.githubusercontent.com/CoCivium/CoBusMirror/04bed0636172b425fbb3ca85ced3af69b35aff14/docs/COBUS_LITE/bus/subsessions/Sub27__LATEST.md |
